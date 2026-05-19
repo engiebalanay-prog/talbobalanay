@@ -1,0 +1,21 @@
+{
+  "hash": "62ce901a",
+  "configHash": "7a7d732a",
+  "lockfileHash": "065df206",
+  "browserHash": "3eb1f59d",
+  "optimized": {
+    "alpinejs": {
+      "src": "../../node_modules/alpinejs/dist/module.esm.js",
+      "file": "alpinejs.js",
+      "fileHash": "86ffa706",
+      "needsInterop": false
+    },
+    "axios": {
+      "src": "../../node_modules/axios/index.js",
+      "file": "axios.js",
+      "fileHash": "5c710f13",
+      "needsInterop": false
+    }
+  },
+  "chunks": {}
+}
